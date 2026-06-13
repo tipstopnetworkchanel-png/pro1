@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Liquid Glass VPN</string>
+    <string name="toast_permission_denied">VPN permission denied</string>
+    <string name="title_file_chooser">Please select a server</string>
+</resources>

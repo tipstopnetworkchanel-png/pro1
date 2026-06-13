@@ -1,0 +1,6 @@
+{
+  "name": "Liquid Glass VPN",
+  "description": "Premium Apple-style Liquid Glass skin for v2rayNG with native Farsi RTL support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
